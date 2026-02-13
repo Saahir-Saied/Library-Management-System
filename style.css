@@ -1,0 +1,209 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+.nav {
+  margin: 20px;
+}
+
+.nav a {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.nav a:hover {
+  background-color: #0056b3;
+}
+
+form input, form button {
+  padding: 10px;
+  margin: 5px;
+  width: 250px;
+}
+
+button {
+  background-color: #28a745; /* Green color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th, td {
+  padding: 10px;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
+
+/* Navbar Styles */
+.navbar {
+  background-color: #333;
+  overflow: hidden;
+  padding: 10px 0;
+  text-align: center; /* Center the navbar items */
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  background-color: #575757;
+  border-radius: 5px;
+}
+
+/* Navbar Links for Books, Members, Issue & Return */
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  background-color: #333;
+  overflow: hidden;
+  text-align: center;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111; /* Darker shade on hover */
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 600px) {
+  ul {
+    width: 100%;
+  }
+
+  li {
+    float: none;
+    width: 100%;
+  }
+}
+
+/* Add Options Section (Add, Edit, Delete) styling */
+.options a{
+  color: white;
+  background-color: #28a745; /* Green color */
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.options a:hover {
+  background-color: #218838;
+  color: white;
+}
+
+/* Add Book Button Styling */
+.add-book a {
+  background-color: #28a745; /* same green as buttons */
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  display: inline-block;
+  margin: 10px 0;
+  transition: background-color 0.3s ease;
+}
+
+.add-book a:hover {
+  background-color: #218838; /* darker green on hover */
+  color: white;
+}
+
+
+/* Table Styling */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #f4f4f4;
+}
+
+.action-btn {
+  background-color: #28a745;
+  padding: 5px 12px;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.action-btn:hover {
+  background-color: #218838;
+}
+
+.submit-btn {
+  padding: 8px 15px;
+  border: none;
+  background-color: green;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.submit-btn:hover {
+  background-color: darkgreen;
+} 
